@@ -18,7 +18,7 @@ A disciplined, continuous 290-day journey mastering data structures, algorithmic
 
 | Phase | Domain / Topic | Day Span | Status |
 | :---: | :--- | :---: | :---: |
-| **01** | Arrays, Hashing & Prefix Sums | Days 001 - 025 | 🚀 **In Progress (Days 1–20 Complete)** |
+| **01** | Arrays, Hashing & Prefix Sums | Days 001 - 025 | 🚀 **In Progress (Days 1–24 Complete)** |
 | **02** | Two Pointers & Sliding Window | Days 026 - 045 | ⏳ Pending |
 | **03** | Stack & Monotonic Stack | Days 046 - 065 | ⏳ Pending |
 | **04** | Binary Search & Search Space | Days 066 - 085 | ⏳ Pending |
@@ -135,11 +135,31 @@ the-290-day-coding-odyssey/
 │   │   ├── 0763-partition-labels/
 │   │   ├── 0283-move-zeroes/
 │   │   └── 0075-sort-colors/
-│   └── Day-020-K-Sum-Combinations-and-Hash-Map-Tradeoffs/
-│       ├── README.md                          # Day 20 summary & pattern notes
-│       ├── 0018-4sum/
-│       ├── 0454-4sum-ii/
-│       └── 0016-3sum-closest/
+│   ├── Day-020-K-Sum-Combinations-and-Hash-Map-Tradeoffs/
+│   │   ├── README.md                          # Day 20 summary & pattern notes
+│   │   ├── 0018-4sum/
+│   │   ├── 0454-4sum-ii/
+│   │   └── 0016-3sum-closest/
+│   ├── Day-021-Matrix-Generation-and-Counting/
+│   │   ├── README.md                          # Day 21 summary & pattern notes
+│   │   ├── 0059-spiral-matrix-ii/
+│   │   ├── 1572-matrix-diagonal-sum/
+│   │   └── 1351-count-negative-numbers-in-a-sorted-matrix/
+│   ├── Day-022-Subsequences-and-Array-Reversals/
+│   │   ├── README.md                          # Day 22 summary & pattern notes
+│   │   ├── 2007-find-original-array-from-doubled-array/
+│   │   ├── 0334-increasing-triplet-subsequence/
+│   │   └── 0189-rotate-array/
+│   ├── Day-023-Image-Shifts-and-Digit-Arrays/
+│   │   ├── README.md                          # Day 23 summary & pattern notes
+│   │   ├── 0835-image-overlap/
+│   │   ├── 0989-add-to-array-form-of-integer/
+│   │   └── 0066-plus-one/
+│   └── Day-024-Geometric-Slope-Hashing-and-Degrees/
+│       ├── README.md                          # Day 24 summary & pattern notes
+│       ├── 0997-find-the-town-judge/
+│       ├── 0149-max-points-on-a-line/
+│       └── 0356-line-reflection/
 ```
 
 ---
@@ -167,3 +187,7 @@ the-290-day-coding-odyssey/
 - [Day 018: Custom Sorting & Quickselect Selection](./01-Arrays-and-Hashing/Day-018-Custom-Sorting-and-Quickselect-Selection/README.md) — *Custom Sort String, Largest Number, Kth Largest Element in an Array*
 - [Day 019: Greedy Partitioning & Dutch National Flag](./01-Arrays-and-Hashing/Day-019-Greedy-Partitioning-and-Dutch-National-Flag/README.md) — *Partition Labels, Move Zeroes, Sort Colors*
 - [Day 020: K-Sum Combinations & Hash Map Tradeoffs](./01-Arrays-and-Hashing/Day-020-K-Sum-Combinations-and-Hash-Map-Tradeoffs/README.md) — *4Sum, 4Sum II, 3Sum Closest*
+- [Day 021: Matrix Generation & Counting in Sorted Grids](./01-Arrays-and-Hashing/Day-021-Matrix-Generation-and-Counting/README.md) — *Spiral Matrix II, Matrix Diagonal Sum, Count Negative Numbers in a Sorted Matrix*
+- [Day 022: Subsequence Logic & Array Reversals](./01-Arrays-and-Hashing/Day-022-Subsequences-and-Array-Reversals/README.md) — *Find Original Array From Doubled Array, Increasing Triplet Subsequence, Rotate Array*
+- [Day 023: Image Shifts & Digit Array Operations](./01-Arrays-and-Hashing/Day-023-Image-Shifts-and-Digit-Arrays/README.md) — *Image Overlap, Add to Array-Form of Integer, Plus One*
+- [Day 024: Geometric Slope Hashing & Degree Counts](./01-Arrays-and-Hashing/Day-024-Geometric-Slope-Hashing-and-Degrees/README.md) — *Find the Town Judge, Max Points on a Line, Line Reflection*
