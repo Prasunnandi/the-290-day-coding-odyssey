@@ -18,8 +18,8 @@ A disciplined, continuous 290-day journey mastering data structures, algorithmic
 
 | Phase | Domain / Topic | Day Span | Status |
 | :---: | :--- | :---: | :---: |
-| **01** | Arrays, Hashing & Prefix Sums | Days 001 - 025 | 🚀 **In Progress (Days 1–24 Complete)** |
-| **02** | Two Pointers & Sliding Window | Days 026 - 045 | ⏳ Pending |
+| **01** | Arrays, Hashing & Prefix Sums | Days 001 - 025 | ✅ **Completed (Days 1–25)** |
+| **02** | Two Pointers & Sliding Window | Days 026 - 045 | 🚀 **In Progress (Days 26–28 Complete)** |
 | **03** | Stack & Monotonic Stack | Days 046 - 065 | ⏳ Pending |
 | **04** | Binary Search & Search Space | Days 066 - 085 | ⏳ Pending |
 | **05** | Linked Lists & Fast/Slow Pointers | Days 086 - 105 | ⏳ Pending |
@@ -155,11 +155,32 @@ the-290-day-coding-odyssey/
 │   │   ├── 0835-image-overlap/
 │   │   ├── 0989-add-to-array-form-of-integer/
 │   │   └── 0066-plus-one/
-│   └── Day-024-Geometric-Slope-Hashing-and-Degrees/
-│       ├── README.md                          # Day 24 summary & pattern notes
-│       ├── 0997-find-the-town-judge/
-│       ├── 0149-max-points-on-a-line/
-│       └── 0356-line-reflection/
+│   ├── Day-024-Geometric-Slope-Hashing-and-Degrees/
+│   │   ├── README.md                          # Day 24 summary & pattern notes
+│   │   ├── 0997-find-the-town-judge/
+│   │   ├── 0149-max-points-on-a-line/
+│   │   └── 0356-line-reflection/
+│   └── Day-025-Phase-1-Mastery-Grand-Review/
+│       ├── README.md                          # Day 25 summary & Phase 1 review
+│       ├── 0554-brick-wall/
+│       ├── 0846-hand-of-straights/
+│       └── 0220-contains-duplicate-iii/
+└── 02-Two-Pointers-and-Sliding-Window/
+    ├── Day-026-Opposite-Ends-Collision-Pointers/
+    │   ├── README.md                          # Day 26 summary & pattern notes
+    │   ├── 0125-valid-palindrome/
+    │   ├── 0167-two-sum-ii-input-array-is-sorted/
+    │   └── 0344-reverse-string/
+    ├── Day-027-3Sum-and-Sorting-Bounds/
+    │   ├── README.md                          # Day 27 summary & pattern notes
+    │   ├── 0015-3sum/
+    │   ├── 0923-3sum-with-multiplicity/
+    │   └── 0259-3sum-smaller/
+    └── Day-028-Area-Optimization-and-Trapping-Rain-Water/
+        ├── README.md                          # Day 28 summary & pattern notes
+        ├── 0011-container-with-most-water/
+        ├── 0042-trapping-rain-water/
+        └── 0844-backspace-string-compare/
 ```
 
 ---
@@ -191,3 +212,9 @@ the-290-day-coding-odyssey/
 - [Day 022: Subsequence Logic & Array Reversals](./01-Arrays-and-Hashing/Day-022-Subsequences-and-Array-Reversals/README.md) — *Find Original Array From Doubled Array, Increasing Triplet Subsequence, Rotate Array*
 - [Day 023: Image Shifts & Digit Array Operations](./01-Arrays-and-Hashing/Day-023-Image-Shifts-and-Digit-Arrays/README.md) — *Image Overlap, Add to Array-Form of Integer, Plus One*
 - [Day 024: Geometric Slope Hashing & Degree Counts](./01-Arrays-and-Hashing/Day-024-Geometric-Slope-Hashing-and-Degrees/README.md) — *Find the Town Judge, Max Points on a Line, Line Reflection*
+- [Day 025: Phase 1 Grand Review: Hash Map & Array Mastery](./01-Arrays-and-Hashing/Day-025-Phase-1-Mastery-Grand-Review/README.md) — *Brick Wall, Hand of Straights, Contains Duplicate III*
+
+### Phase 2: Two Pointers & Sliding Window
+- [Day 026: Opposite-Ends Collision Pointers](./02-Two-Pointers-and-Sliding-Window/Day-026-Opposite-Ends-Collision-Pointers/README.md) — *Valid Palindrome, Two Sum II - Input Array Is Sorted, Reverse String*
+- [Day 027: 3Sum & Sorting Bounds](./02-Two-Pointers-and-Sliding-Window/Day-027-3Sum-and-Sorting-Bounds/README.md) — *3Sum, 3Sum With Multiplicity, 3Sum Smaller*
+- [Day 028: Area Optimization & Trapping Rain Water](./02-Two-Pointers-and-Sliding-Window/Day-028-Area-Optimization-and-Trapping-Rain-Water/README.md) — *Container With Most Water, Trapping Rain Water, Backspace String Compare*
