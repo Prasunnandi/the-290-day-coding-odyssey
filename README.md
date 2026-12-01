@@ -19,7 +19,7 @@ A disciplined, continuous 290-day journey mastering data structures, algorithmic
 | Phase | Domain / Topic | Day Span | Status |
 | :---: | :--- | :---: | :---: |
 | **01** | Arrays, Hashing & Prefix Sums | Days 001 - 025 | ✅ **Completed (Days 1–25)** |
-| **02** | Two Pointers & Sliding Window | Days 026 - 045 | 🚀 **In Progress (Days 26–28 Complete)** |
+| **02** | Two Pointers & Sliding Window | Days 026 - 045 | 🚀 **In Progress (Days 26–32 Complete)** |
 | **03** | Stack & Monotonic Stack | Days 046 - 065 | ⏳ Pending |
 | **04** | Binary Search & Search Space | Days 066 - 085 | ⏳ Pending |
 | **05** | Linked Lists & Fast/Slow Pointers | Days 086 - 105 | ⏳ Pending |
@@ -176,11 +176,31 @@ the-290-day-coding-odyssey/
     │   ├── 0015-3sum/
     │   ├── 0923-3sum-with-multiplicity/
     │   └── 0259-3sum-smaller/
-    └── Day-028-Area-Optimization-and-Trapping-Rain-Water/
-        ├── README.md                          # Day 28 summary & pattern notes
-        ├── 0011-container-with-most-water/
-        ├── 0042-trapping-rain-water/
-        └── 0844-backspace-string-compare/
+    ├── Day-028-Area-Optimization-and-Trapping-Rain-Water/
+    │   ├── README.md                          # Day 28 summary & pattern notes
+    │   ├── 0011-container-with-most-water/
+    │   ├── 0042-trapping-rain-water/
+    │   └── 0844-backspace-string-compare/
+    ├── Day-029-Read-Write-Slow-Fast-Pointers/
+    │   ├── README.md                          # Day 29 summary & pattern notes
+    │   ├── 0026-remove-duplicates-from-sorted-array/
+    │   ├── 0080-remove-duplicates-from-sorted-array-ii/
+    │   └── 0027-remove-element/
+    ├── Day-030-Floyds-Cycle-and-Greedy-Two-Pointers/
+    │   ├── README.md                          # Day 30 summary & pattern notes
+    │   ├── 0202-happy-number/
+    │   ├── 0881-boats-to-save-people/
+    │   └── 0977-squares-of-a-sorted-array/
+    ├── Day-031-Interval-Overlaps-and-Mountain-Scan/
+    │   ├── README.md                          # Day 31 summary & pattern notes
+    │   ├── 0986-interval-list-intersections/
+    │   ├── 0845-longest-mountain-in-array/
+    │   └── 0680-valid-palindrome-ii/
+    └── Day-032-Geometric-Triangles-and-Combinatorial-Pointers/
+        ├── README.md                          # Day 32 summary & pattern notes
+        ├── 1498-number-of-subsequences-that-satisfy-the-given-sum-condition/
+        ├── 0611-valid-triangle-number/
+        └── 1577-number-of-ways-where-square-equals-product-of-two-numbers/
 ```
 
 ---
@@ -218,3 +238,7 @@ the-290-day-coding-odyssey/
 - [Day 026: Opposite-Ends Collision Pointers](./02-Two-Pointers-and-Sliding-Window/Day-026-Opposite-Ends-Collision-Pointers/README.md) — *Valid Palindrome, Two Sum II - Input Array Is Sorted, Reverse String*
 - [Day 027: 3Sum & Sorting Bounds](./02-Two-Pointers-and-Sliding-Window/Day-027-3Sum-and-Sorting-Bounds/README.md) — *3Sum, 3Sum With Multiplicity, 3Sum Smaller*
 - [Day 028: Area Optimization & Trapping Rain Water](./02-Two-Pointers-and-Sliding-Window/Day-028-Area-Optimization-and-Trapping-Rain-Water/README.md) — *Container With Most Water, Trapping Rain Water, Backspace String Compare*
+- [Day 029: Slow/Fast Read-Write Pointers](./02-Two-Pointers-and-Sliding-Window/Day-029-Read-Write-Slow-Fast-Pointers/README.md) — *Remove Duplicates from Sorted Array, Remove Duplicates II, Remove Element*
+- [Day 030: Floyd's Cycle & Greedy Two Pointers](./02-Two-Pointers-and-Sliding-Window/Day-030-Floyds-Cycle-and-Greedy-Two-Pointers/README.md) — *Happy Number, Boats to Save People, Squares of a Sorted Array*
+- [Day 031: Interval Overlaps & Mountain Scan](./02-Two-Pointers-and-Sliding-Window/Day-031-Interval-Overlaps-and-Mountain-Scan/README.md) — *Interval List Intersections, Longest Mountain in Array, Valid Palindrome II*
+- [Day 032: Geometric Triangles & Combinatorial Two Pointers](./02-Two-Pointers-and-Sliding-Window/Day-032-Geometric-Triangles-and-Combinatorial-Pointers/README.md) — *Number of Subsequences Satisfying Sum Condition, Valid Triangle Number, Number of Ways Where Square Equals Product*
