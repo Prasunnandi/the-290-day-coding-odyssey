@@ -19,7 +19,7 @@ A disciplined, continuous 290-day journey mastering data structures, algorithmic
 | Phase | Domain / Topic | Day Span | Status |
 | :---: | :--- | :---: | :---: |
 | **01** | Arrays, Hashing & Prefix Sums | Days 001 - 025 | ✅ **Completed (Days 1–25)** |
-| **02** | Two Pointers & Sliding Window | Days 026 - 045 | 🚀 **In Progress (Days 26–32 Complete)** |
+| **02** | Two Pointers & Sliding Window | Days 026 - 045 | 🚀 **In Progress (Days 26–36 Complete)** |
 | **03** | Stack & Monotonic Stack | Days 046 - 065 | ⏳ Pending |
 | **04** | Binary Search & Search Space | Days 066 - 085 | ⏳ Pending |
 | **05** | Linked Lists & Fast/Slow Pointers | Days 086 - 105 | ⏳ Pending |
@@ -196,11 +196,31 @@ the-290-day-coding-odyssey/
     │   ├── 0986-interval-list-intersections/
     │   ├── 0845-longest-mountain-in-array/
     │   └── 0680-valid-palindrome-ii/
-    └── Day-032-Geometric-Triangles-and-Combinatorial-Pointers/
-        ├── README.md                          # Day 32 summary & pattern notes
-        ├── 1498-number-of-subsequences-that-satisfy-the-given-sum-condition/
-        ├── 0611-valid-triangle-number/
-        └── 1577-number-of-ways-where-square-equals-product-of-two-numbers/
+    ├── Day-032-Geometric-Triangles-and-Combinatorial-Pointers/
+    │   ├── README.md                          # Day 32 summary & pattern notes
+    │   ├── 1498-number-of-subsequences-that-satisfy-the-given-sum-condition/
+    │   ├── 0611-valid-triangle-number/
+    │   └── 1577-number-of-ways-where-square-equals-product-of-two-numbers/
+    ├── Day-033-Fixed-Size-Window-Rolling-Computations/
+    │   ├── README.md                          # Day 33 summary & pattern notes
+    │   ├── 0643-maximum-average-subarray-i/
+    │   ├── 1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/
+    │   └── 1456-maximum-number-of-vowels-in-a-substring-of-given-length/
+    ├── Day-034-Rolling-Frequency-and-Anagram-Search/
+    │   ├── README.md                          # Day 34 summary & pattern notes
+    │   ├── 0567-permutation-in-string/
+    │   ├── 0438-find-all-anagrams-in-a-string/
+    │   └── 0187-repeated-dna-sequences/
+    ├── Day-035-Dynamic-Expanding-and-Contracting-Window/
+    │   ├── README.md                          # Day 35 summary & pattern notes
+    │   ├── 0003-longest-substring-without-repeating-characters/
+    │   ├── 0424-longest-repeating-character-replacement/
+    │   └── 2024-maximize-the-confusion-of-an-exam/
+    └── Day-036-At-Most-K-Constraint-Subarrays/
+        ├── README.md                          # Day 36 summary & pattern notes
+        ├── 0904-fruit-into-baskets/
+        ├── 1208-get-equal-substrings-within-budget/
+        └── 1493-longest-subarray-of-1s-after-deleting-one-element/
 ```
 
 ---
@@ -242,3 +262,7 @@ the-290-day-coding-odyssey/
 - [Day 030: Floyd's Cycle & Greedy Two Pointers](./02-Two-Pointers-and-Sliding-Window/Day-030-Floyds-Cycle-and-Greedy-Two-Pointers/README.md) — *Happy Number, Boats to Save People, Squares of a Sorted Array*
 - [Day 031: Interval Overlaps & Mountain Scan](./02-Two-Pointers-and-Sliding-Window/Day-031-Interval-Overlaps-and-Mountain-Scan/README.md) — *Interval List Intersections, Longest Mountain in Array, Valid Palindrome II*
 - [Day 032: Geometric Triangles & Combinatorial Two Pointers](./02-Two-Pointers-and-Sliding-Window/Day-032-Geometric-Triangles-and-Combinatorial-Pointers/README.md) — *Number of Subsequences Satisfying Sum Condition, Valid Triangle Number, Number of Ways Where Square Equals Product*
+- [Day 033: Fixed-Size Window Rolling Computations](./02-Two-Pointers-and-Sliding-Window/Day-033-Fixed-Size-Window-Rolling-Computations/README.md) — *Maximum Average Subarray I, Number of Sub-arrays Avg >= Threshold, Max Vowels in Window*
+- [Day 034: Rolling Frequency Window & Anagram Search](./02-Two-Pointers-and-Sliding-Window/Day-034-Rolling-Frequency-and-Anagram-Search/README.md) — *Permutation in String, Find All Anagrams in a String, Repeated DNA Sequences*
+- [Day 035: Dynamic Expanding & Contracting Windows](./02-Two-Pointers-and-Sliding-Window/Day-035-Dynamic-Expanding-and-Contracting-Window/README.md) — *Longest Substring Without Repeating Characters, Longest Repeating Character Replacement, Maximize the Confusion of an Exam*
+- [Day 036: At-Most-K Constraint Subarrays](./02-Two-Pointers-and-Sliding-Window/Day-036-At-Most-K-Constraint-Subarrays/README.md) — *Fruit Into Baskets, Get Equal Substrings Within Budget, Longest Subarray of 1's After Deleting One Element*
