@@ -19,7 +19,7 @@ A disciplined, continuous 290-day journey mastering data structures, algorithmic
 | Phase | Domain / Topic | Day Span | Status |
 | :---: | :--- | :---: | :---: |
 | **01** | Arrays, Hashing & Prefix Sums | Days 001 - 025 | ✅ **Completed (Days 1–25)** |
-| **02** | Two Pointers & Sliding Window | Days 026 - 045 | 🚀 **In Progress (Days 26–36 Complete)** |
+| **02** | Two Pointers & Sliding Window | Days 026 - 045 | 🚀 **In Progress (Days 26–40 Complete)** |
 | **03** | Stack & Monotonic Stack | Days 046 - 065 | ⏳ Pending |
 | **04** | Binary Search & Search Space | Days 066 - 085 | ⏳ Pending |
 | **05** | Linked Lists & Fast/Slow Pointers | Days 086 - 105 | ⏳ Pending |
@@ -216,11 +216,31 @@ the-290-day-coding-odyssey/
     │   ├── 0003-longest-substring-without-repeating-characters/
     │   ├── 0424-longest-repeating-character-replacement/
     │   └── 2024-maximize-the-confusion-of-an-exam/
-    └── Day-036-At-Most-K-Constraint-Subarrays/
-        ├── README.md                          # Day 36 summary & pattern notes
-        ├── 0904-fruit-into-baskets/
-        ├── 1208-get-equal-substrings-within-budget/
-        └── 1493-longest-subarray-of-1s-after-deleting-one-element/
+    ├── Day-036-At-Most-K-Constraint-Subarrays/
+    │   ├── README.md                          # Day 36 summary & pattern notes
+    │   ├── 0904-fruit-into-baskets/
+    │   ├── 1208-get-equal-substrings-within-budget/
+    │   └── 1493-longest-subarray-of-1s-after-deleting-one-element/
+    ├── Day-037-Minimum-Window-and-Deque-Maximum/
+    │   ├── README.md                          # Day 37 summary & pattern notes
+    │   ├── 0076-minimum-window-substring/
+    │   ├── 0239-sliding-window-maximum/
+    │   └── 0030-substring-with-concatenation-of-all-words/
+    ├── Day-038-Exact-K-Difference-Trick/
+    │   ├── README.md                          # Day 38 summary & pattern notes
+    │   ├── 0992-subarrays-with-k-different-integers/
+    │   ├── 1248-count-number-of-nice-subarrays/
+    │   └── 0930-binary-subarrays-with-sum/
+    ├── Day-039-Shrinking-Window-Target-Sum/
+    │   ├── README.md                          # Day 39 summary & pattern notes
+    │   ├── 1658-minimum-operations-to-reduce-x-to-zero/
+    │   ├── 2516-take-k-of-each-character-from-left-and-right/
+    │   └── 2461-maximum-sum-of-distinct-subarrays-with-length-k/
+    └── Day-040-Circular-and-Greedy-Sliding-Window/
+        ├── README.md                          # Day 40 summary & pattern notes
+        ├── 1052-grumpy-bookstore-owner/
+        ├── 1838-frequency-of-the-most-frequent-element/
+        └── 1423-maximum-points-you-can-obtain-from-cards/
 ```
 
 ---
@@ -266,3 +286,7 @@ the-290-day-coding-odyssey/
 - [Day 034: Rolling Frequency Window & Anagram Search](./02-Two-Pointers-and-Sliding-Window/Day-034-Rolling-Frequency-and-Anagram-Search/README.md) — *Permutation in String, Find All Anagrams in a String, Repeated DNA Sequences*
 - [Day 035: Dynamic Expanding & Contracting Windows](./02-Two-Pointers-and-Sliding-Window/Day-035-Dynamic-Expanding-and-Contracting-Window/README.md) — *Longest Substring Without Repeating Characters, Longest Repeating Character Replacement, Maximize the Confusion of an Exam*
 - [Day 036: At-Most-K Constraint Subarrays](./02-Two-Pointers-and-Sliding-Window/Day-036-At-Most-K-Constraint-Subarrays/README.md) — *Fruit Into Baskets, Get Equal Substrings Within Budget, Longest Subarray of 1's After Deleting One Element*
+- [Day 037: Minimum Window & Deque Maximum](./02-Two-Pointers-and-Sliding-Window/Day-037-Minimum-Window-and-Deque-Maximum/README.md) — *Minimum Window Substring, Sliding Window Maximum, Substring with Concatenation of All Words*
+- [Day 038: Exact-K Difference Trick](./02-Two-Pointers-and-Sliding-Window/Day-038-Exact-K-Difference-Trick/README.md) — *Subarrays with K Different Integers, Count Number of Nice Subarrays, Binary Subarrays With Sum*
+- [Day 039: Shrinking & Complement Target-Sum Windows](./02-Two-Pointers-and-Sliding-Window/Day-039-Shrinking-Window-Target-Sum/README.md) — *Minimum Operations to Reduce X to Zero, Take K of Each Character From Left and Right, Maximum Sum of Distinct Subarrays With Length K*
+- [Day 040: Circular & Greedy Sliding Window](./02-Two-Pointers-and-Sliding-Window/Day-040-Circular-and-Greedy-Sliding-Window/README.md) — *Grumpy Bookstore Owner, Frequency of the Most Frequent Element, Maximum Points You Can Obtain from Cards*
