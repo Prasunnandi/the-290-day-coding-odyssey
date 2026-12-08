@@ -19,7 +19,7 @@ A disciplined, continuous 290-day journey mastering data structures, algorithmic
 | Phase | Domain / Topic | Day Span | Status |
 | :---: | :--- | :---: | :---: |
 | **01** | Arrays, Hashing & Prefix Sums | Days 001 - 025 | ✅ **Completed (Days 1–25)** |
-| **02** | Two Pointers & Sliding Window | Days 026 - 045 | 🚀 **In Progress (Days 26–40 Complete)** |
+| **02** | Two Pointers & Sliding Window | Days 026 - 045 | ✅ **Completed (Days 26–45)** |
 | **03** | Stack & Monotonic Stack | Days 046 - 065 | ⏳ Pending |
 | **04** | Binary Search & Search Space | Days 066 - 085 | ⏳ Pending |
 | **05** | Linked Lists & Fast/Slow Pointers | Days 086 - 105 | ⏳ Pending |
@@ -236,11 +236,36 @@ the-290-day-coding-odyssey/
     │   ├── 1658-minimum-operations-to-reduce-x-to-zero/
     │   ├── 2516-take-k-of-each-character-from-left-and-right/
     │   └── 2461-maximum-sum-of-distinct-subarrays-with-length-k/
-    └── Day-040-Circular-and-Greedy-Sliding-Window/
-        ├── README.md                          # Day 40 summary & pattern notes
-        ├── 1052-grumpy-bookstore-owner/
-        ├── 1838-frequency-of-the-most-frequent-element/
-        └── 1423-maximum-points-you-can-obtain-from-cards/
+    ├── Day-040-Circular-and-Greedy-Sliding-Window/
+    │   ├── README.md                          # Day 40 summary & pattern notes
+    │   ├── 1052-grumpy-bookstore-owner/
+    │   ├── 1838-frequency-of-the-most-frequent-element/
+    │   └── 1423-maximum-points-you-can-obtain-from-cards/
+    ├── Day-041-Subsegment-Replacement-and-Cards/
+    │   ├── README.md                          # Day 41 summary & pattern notes
+    │   ├── 1234-replace-the-substring-for-balanced-string/
+    │   ├── 2260-minimum-consecutive-cards-to-pick-up/
+    │   └── 1695-maximum-erasure-value/
+    ├── Day-042-Monotonic-Deque-Shortest-Subarray/
+    │   ├── README.md                          # Day 42 summary & pattern notes
+    │   ├── 0862-shortest-subarray-with-sum-at-least-k/
+    │   ├── 1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/
+    │   └── 1499-max-value-of-equation/
+    ├── Day-043-K-Distinct-Characters-Substrings/
+    │   ├── README.md                          # Day 43 summary & pattern notes
+    │   ├── 2958-length-of-longest-subarray-with-at-most-k-frequency/
+    │   ├── 0340-longest-substring-with-at-most-k-distinct-characters/
+    │   └── 0159-longest-substring-with-at-most-two-distinct-characters/
+    ├── Day-044-String-Trimming-and-Lexicographical-Scan/
+    │   ├── README.md                          # Day 44 summary & pattern notes
+    │   ├── 1750-minimum-length-of-string-after-deleting-similar-ends/
+    │   ├── 1163-last-substring-in-lexicographical-order/
+    │   └── 0792-number-of-matching-subsequences/
+    └── Day-045-Phase-2-Mastery-Grand-Review/
+        ├── README.md                          # Day 45 summary & Phase 2 review
+        ├── 2398-maximum-number-of-robots-within-budget/
+        ├── 2444-count-subarrays-with-fixed-bounds/
+        └── 0395-longest-substring-with-at-least-k-repeating-characters/
 ```
 
 ---
@@ -290,3 +315,8 @@ the-290-day-coding-odyssey/
 - [Day 038: Exact-K Difference Trick](./02-Two-Pointers-and-Sliding-Window/Day-038-Exact-K-Difference-Trick/README.md) — *Subarrays with K Different Integers, Count Number of Nice Subarrays, Binary Subarrays With Sum*
 - [Day 039: Shrinking & Complement Target-Sum Windows](./02-Two-Pointers-and-Sliding-Window/Day-039-Shrinking-Window-Target-Sum/README.md) — *Minimum Operations to Reduce X to Zero, Take K of Each Character From Left and Right, Maximum Sum of Distinct Subarrays With Length K*
 - [Day 040: Circular & Greedy Sliding Window](./02-Two-Pointers-and-Sliding-Window/Day-040-Circular-and-Greedy-Sliding-Window/README.md) — *Grumpy Bookstore Owner, Frequency of the Most Frequent Element, Maximum Points You Can Obtain from Cards*
+- [Day 041: Subsegment Replacement & Card Matching](./02-Two-Pointers-and-Sliding-Window/Day-041-Subsegment-Replacement-and-Cards/README.md) — *Replace the Substring for Balanced String, Minimum Consecutive Cards to Pick Up, Maximum Erasure Value*
+- [Day 042: Monotonic Deque Shortest Subarray](./02-Two-Pointers-and-Sliding-Window/Day-042-Monotonic-Deque-Shortest-Subarray/README.md) — *Shortest Subarray with Sum at Least K, Longest Continuous Subarray Absolute Diff <= Limit, Max Value of Equation*
+- [Day 043: K-Distinct Characters & Frequency-Bounded Subarrays](./02-Two-Pointers-and-Sliding-Window/Day-043-K-Distinct-Characters-Substrings/README.md) — *Length of Longest Subarray With at Most K Frequency, Longest Substring At Most K Distinct, Longest Substring At Most 2 Distinct*
+- [Day 044: String Trimming & Two-Pointer Lexicographical Scan](./02-Two-Pointers-and-Sliding-Window/Day-044-String-Trimming-and-Lexicographical-Scan/README.md) — *Minimum Length of String After Deleting Similar Ends, Last Substring in Lexicographical Order, Number of Matching Subsequences*
+- [Day 045: Phase 2 Grand Review: Sliding Window & Two Pointers](./02-Two-Pointers-and-Sliding-Window/Day-045-Phase-2-Mastery-Grand-Review/README.md) — *Maximum Number of Robots Within Budget, Count Subarrays With Fixed Bounds, Longest Substring with At Least K Repeating Characters*
